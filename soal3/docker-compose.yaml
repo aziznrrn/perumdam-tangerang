@@ -1,0 +1,21 @@
+name: soal3
+
+services:
+  postgres:
+    image: docker.io/library/postgres:16-alpine
+    environment:
+      POSTGRES_USER: soal3
+      POSTGRES_PASSWORD: soal3
+      POSTGRES_DB: soal3
+    ports:
+      - "5433:5433"
+    volumes:
+      - soal3:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U soal3 -d soal3"]
+      interval: 2s
+      timeout: 5s
+      retries: 2
+
+volumes:
+  soal3:

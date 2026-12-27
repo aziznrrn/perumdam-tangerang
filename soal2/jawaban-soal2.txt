@@ -1,0 +1,2 @@
+3a. pemakaian 15 m^3 tidak serta merta dihitung tarif progresif karena 0-10 harus dihitung menggunakan tarif awal
+3b. pemakaian 0 m^3 tetap mendapatkan tagihan karena terdapat biaya admin yang tetap harus dibayarkan meskipun tidak ada pemakaian
